@@ -1,0 +1,137 @@
+you> remember my tone is warm and plain
+[offline demo mode] plan: save preference
+Remembered: tone is warm and plain. Say what do you remember to view it.
+
+you> remember my audience is new developers
+[offline demo mode] plan: save preference
+Remembered: audience is new developers. Say what do you remember to view it.
+
+you> remember banned words are synergy, leverage
+[offline demo mode] plan: save preference
+Remembered: banned words is synergy, leverage. Say what do you remember to view it.
+
+you> new draft: Launch Notes | We really just shipped a writing agent today. The report was written by the team and it is basically a synergy tool for many writers.
+[offline demo mode] plan: save draft and verify in state
+Saved draft #1 'Launch Notes' with 25 words.
+
+you> drafts
+[offline demo mode] plan: list drafts
+Your drafts:
+#1 Launch Notes (25 words, draft)
+
+you> analyze draft 1
+[offline demo mode] plan: run analyze locally on the text
+Words: 25 in 2 sentences (average 12.5 words each, about 1 minute read).
+Readability: 62/100, standard, clear for most readers.
+Passive voice hints: 1 (was written).
+Filler words: really x1, just x1, basically x1.
+Weasel words to make specific: many.
+Long sentences over 25 words: 0.
+Most repeated content words: none stand out.
+Your banned words present: synergy.
+
+you> proofread: the the draft  is ready .i think it works
+[offline demo mode] plan: run proofread locally on the text
+Proofread found:
+- double spaces found
+- repeated word: 'the the'
+- a sentence starts lowercase
+- space before punctuation
+- missing space after punctuation
+- no ending punctuation
+- lowercase 'i' should be 'I'
+
+you> shorten: I really just want to say that we basically shipped it in order to learn fast.
+[offline demo mode] plan: run shorten locally on the text
+Shortened from 16 to 11 words:
+I want to say that we shipped it to learn fast.
+
+you> make formal: I can't buy this yet, thanks
+[offline demo mode] plan: run make formal locally on the text
+Made formal (thanks -> thank you; can't -> cannot; buy -> purchase):
+I cannot purchase this yet, thank you
+
+you> outline for building a writing agent
+[offline demo mode] plan: build outline from topic and memory
+Outline for building a writing agent:
+(Written for your remembered audience: new developers.)
+1. Hook: the surprising fact or problem in one line
+2. Why building a writing agent matters now, with one concrete example
+3. The main idea in plain words
+4. How it works, step by step
+5. What you learned or what changed
+6. Honest limits and what comes next
+7. Close: one clear takeaway and a question for readers
+
+you> headlines for a writing agent
+[offline demo mode] plan: generate headline ideas
+Headline ideas:
+- How writing agent Changed the Way I Work
+- Writing agent: What I Learned Building It in the Open
+- The Honest Guide to writing agent
+- Why writing agent Matters More Than You Think
+- I Tried writing agent So You Do Not Have To Guess
+- Writing agent Explained in Plain Words
+- Five Lessons From writing agent
+
+you> tone of: a great clear win and a wonderful success
+[offline demo mode] plan: run tone of locally on the text
+Tone reads mostly positive: 5 positive signals, 0 negative signals across 8 words. This is a word level estimate, not a verdict on intent.
+
+you> keywords in: agents write drafts and agents check drafts daily
+[offline demo mode] plan: count content words
+Top keywords:
+- agents: 2 (25.0%)
+- drafts: 2 (25.0%)
+- write: 1 (12.5%)
+- check: 1 (12.5%)
+- daily: 1 (12.5%)
+
+you> citation apa: Cherupalli, A., 2026, DraftPilot Agent
+[offline demo mode] plan: format APA citation
+Cherupalli, A. (2026). DraftPilot Agent.
+
+you> set word goal 500
+[offline demo mode] plan: save daily word goal
+Daily word goal set to 500 words.
+
+you> log 320 words
+[offline demo mode] plan: log session and verify totals
+Logged 320 words. Today: 320 words. Goal 500: not yet. Streak: 1 day(s).
+
+you> publish draft 1
+[offline demo mode] plan: gate publishing behind approval
+Approval #1 created (high risk): Mark draft #1 'Launch Notes' ready to publish. Consequence: The draft is marked ready only. DraftPilot never posts anything itself; you publish it where you choose. Say approve 1, reject 1, snooze 1, or edit approval 1: <note>. It expires in 48 hours.
+
+you> approvals
+[offline demo mode] plan: list pending approvals
+#1 [high] Mark draft #1 'Launch Notes' ready to publish - The draft is marked ready only. DraftPilot never posts anything itself; you publish it where you choose.
+
+you> approve 1
+[offline demo mode] plan: mark ready and verify status
+Approved. Draft #1 'Launch Notes' is marked ready. Nothing was posted anywhere; publishing stays your step.
+
+you> remind me tomorrow at 9am to edit the launch draft
+[offline demo mode] plan: save reminder
+Reminder #1: edit the launch draft at 2026-12-26 09:00.
+
+you> follow up on editor reply about the article
+[offline demo mode] plan: track open thread
+Follow up #1 tracked: editor reply about the article. It stays open until you resolve it.
+
+you> briefing
+[offline demo mode] plan: build briefing from stored state
+Writing briefing for 2026-12-25:
+Drafts: 1 total, 1 marked ready.
+Words logged today: 320 of your 500 goal.
+Writing streak: 1 day(s).
+Approvals waiting: 0.
+Reminders due by tomorrow: 1.
+Open follow ups: 1.
+Remembered tone: warm and plain.
+
+you> write me a poem about the moon
+[offline demo mode] plan: no local tool matched and no working Gemini key
+Offline demo mode: no working Gemini key is set, so I cannot answer that freely. Every local writing tool still works; say help for commands, or set GEMINI_API_KEY and ask again.
+(not verified, nothing was claimed as done)
+

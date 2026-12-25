@@ -1,0 +1,23 @@
+Title: I Built DraftPilot, a Writing Assistant That Shows Its Work
+
+Subtitle: Rough words in. Clear writing out. And nothing ever posts itself.
+
+I write every day. Articles, notes, launch posts, drafts that start strong and end in a pile of filler words. So today I built the assistant I actually needed. I call it DraftPilot.
+
+DraftPilot is a personal writing assistant that understands plain words. I tell it my tone and my audience once, and it remembers. I start a draft, and it counts my words and keeps the draft safe. I ask it to analyze the draft, and it shows me the truth. Readability score. Filler words by name and count. Passive voice hints. Weasel words that need to become specific. Even the words I personally banned, flagged the moment they sneak back in.
+
+That honesty is the whole design. When I ask for a summary, it builds the summary from my own sentences. When I ask for tone, it shows the signal counts behind the estimate. When I ask it to shorten a paragraph, it shows the word count before and after. Nothing hides behind a magic score.
+
+The rewrites earned their place too. Make formal turns casual words into careful ones and lists every swap. Make casual does the reverse. Outlines use my remembered audience. Headlines give me seven honest starting points. Citations come out in APA or MLA format. A daily word goal and a writing streak keep the habit visible.
+
+One rule matters most to me. DraftPilot never posts anything. When I say publish, it does not publish. It creates an approval request with a risk label and a plain consequence line. If I approve, the draft is only marked ready. The final step stays mine, always. Deleting drafts and clearing memory sit behind the same approval gate, and stale requests expire on their own.
+
+The honest learning from today surprised me. My first citation test failed because author names carry commas, and my parser was too simple for real names. A tiny bug, caught only because I trained the agent with realistic trials before calling it done. That is exactly why I test in the open. Real inputs find real failures.
+
+DraftPilot runs as a Windows desktop app, an Android app, and a web app from one shared engine. Gemini governs open questions when a key is present. With no key, it says plainly that it is in offline demo mode, and every local writing tool still works. Twenty three Python tests and eleven JavaScript tests pass, and the trial session ships inside the repo.
+
+The code is open source under the MIT license. You can read it, run it, and build on it here: https://github.com/Aryanch1/DraftPilot-Agent
+
+What would you want a writing assistant to check before you publish? Tell me in the comments. I read every thoughtful reply, and your ideas shape what I build next.
+
+Follow and subscribe for more. Your support helps us bring you more videos every day.
